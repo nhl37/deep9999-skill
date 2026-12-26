@@ -1,0 +1,33 @@
+{
+  "name": "d9coder",
+  "version": "1.0.11",
+  "description": "受控扫描、读取与补丁写入的 CodeBuddy / WorkBuddy skill",
+  "type": "module",
+  "license": "MIT",
+  "author": "nhl37",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhl37/deep9999-skill.git"
+  },
+  "homepage": "https://github.com/nhl37/deep9999-skill#readme",
+  "bugs": {
+    "url": "https://github.com/nhl37/deep9999-skill/issues"
+  },
+  "keywords": ["codebuddy", "workbuddy", "skill", "d9coder", "token-optimization", "code-patch"],
+  "files": ["SKILL.md", "README.md", "README.en.md", "LICENSE", "references", "scripts", "_icon.png"],
+  "bin": {
+    "d9coder": "scripts/cli.mjs",
+    "d9coder-qa": "scripts/qa-inspect.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "install-skill": "node scripts/install.mjs",
+    "package": "node scripts/package.mjs",
+    "publish:skillhub": "node scripts/package.mjs --skillhub",
+    "build-core-vendor": "node scripts/build-core-vendor.mjs",
+    "skillhub-install": "node tools/skillhub-install.mjs"
+  }
+}
